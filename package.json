@@ -1,0 +1,16 @@
+{
+  "name": "pi-ask-other-model",
+  "version": "0.1.0",
+  "description": "Pi extension that adds an /ask command and an ask_other_model tool for single-turn calls to other configured models",
+  "keywords": ["pi", "pi-extension", "llm", "multi-model"],
+  "private": false,
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}
