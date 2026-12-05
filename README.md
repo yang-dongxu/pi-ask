@@ -18,7 +18,7 @@ conversation history and no tool access.
 As a Pi package (from git):
 
 ```bash
-pi install git:github.com/yang-dongxu/pi_ask_other_model
+pi install git:github.com/yang-dongxu/pi-ask_other_model
 ```
 
 Or copy/symlink the directory into Pi's global extension directory (a directory with `index.ts` is
