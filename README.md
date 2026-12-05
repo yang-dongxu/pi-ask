@@ -1,4 +1,7 @@
-# pi-ask-other-model
+# pi-ask
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+![Pi extension](https://img.shields.io/badge/pi-extension-8A2BE2)
 
 A [Pi](https://github.com/earendil-works/pi) extension that lets the agent (and you) ask a
 **different** model a single-turn question, without giving it the current conversation or any tools.
@@ -31,6 +34,14 @@ ln -s "$PWD" ~/.pi/agent/extensions/ask-other-model
 Then start Pi (or run `/reload`). No `npm install` is needed: the extension only imports packages
 that Pi already provides (`@earendil-works/pi-ai`, `@earendil-works/pi-coding-agent`,
 `@earendil-works/pi-tui`, `typebox`), declared as `peerDependencies`.
+
+### Update / uninstall
+
+```bash
+pi update git:github.com/yang-dongxu/pi-ask   # update this package only
+pi update --extensions                        # update every installed package
+pi remove git:github.com/yang-dongxu/pi-ask   # remove the package and its settings entry
+```
 
 ## Use it from chat: `/ask`
 
@@ -91,7 +102,16 @@ Model selection uses Pi's model registry, so only models with configured authent
 If scoped models are active, those are preferred; otherwise providers with configured thinking levels
 come first. When images are attached, the interactive picker only lists vision-capable models.
 
+## Requirements
+
+Developed and tested with Pi 1.8.0. The extension uses only Pi-provided packages, so there is nothing
+else to install.
+
 ## Notes
 
 - Extensions run with your full system permissions. Read the source before installing.
 - The extension makes no network calls of its own; requests go through Pi's configured providers.
+
+## License
+
+[MIT](./LICENSE)

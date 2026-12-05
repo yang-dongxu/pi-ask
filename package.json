@@ -1,8 +1,15 @@
 {
-  "name": "pi-ask-other-model",
+  "name": "pi-ask",
   "version": "0.1.0",
   "description": "Pi extension that adds an /ask command and an ask_other_model tool for single-turn calls to other configured models",
-  "keywords": ["pi", "pi-extension", "llm", "multi-model"],
+  "license": "MIT",
+  "keywords": ["pi", "pi-package", "pi-extension", "llm", "multi-model"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yang-dongxu/pi-ask.git"
+  },
+  "homepage": "https://github.com/yang-dongxu/pi-ask#readme",
+  "bugs": "https://github.com/yang-dongxu/pi-ask/issues",
   "private": false,
   "pi": {
     "extensions": ["./index.ts"]
